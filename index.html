@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blue Harbor Fish Market</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero" id="top">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">B</span>
+            <div>
+              <p>Blue Harbor</p>
+              <span>Fresh Fish Market</span>
+            </div>
+          </div>
+          <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#catalog">Fish</a>
+            <a href="#process">Process</a>
+            <a href="#testimonials">Reviews</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <p class="eyebrow">Professional seafood supply, designed for easy ordering</p>
+            <h1>Fresh fish for home kitchens, restaurants, and repeat buyers.</h1>
+            <p class="hero-text">
+              Blue Harbor Fish Market helps clients source premium fish online with reliable
+              packing, quick dispatch, and a clear order path from first inquiry to delivery.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Request a Quote</a>
+              <a class="btn btn-secondary" href="#catalog">Browse Fish</a>
+            </div>
+            <div class="hero-stats">
+              <div>
+                <strong>24h</strong>
+                <span>dispatch window</span>
+              </div>
+              <div>
+                <strong>6 days</strong>
+                <span>fresh stock rotation</span>
+              </div>
+              <div>
+                <strong>4.9/5</strong>
+                <span>client satisfaction</span>
+              </div>
+            </div>
+          </section>
+
+          <aside class="hero-card">
+            <p class="card-label">Lead generation focus</p>
+            <h2>Get a same-day response on bulk and retail fish orders.</h2>
+            <p class="hero-card-text">
+              Use the contact form to request pricing, delivery options, and product availability.
+            </p>
+            <ul>
+              <li>Retail orders for families and home cooks</li>
+              <li>Bulk supply for restaurants and food businesses</li>
+              <li>Cold-packed delivery with handling guidance</li>
+            </ul>
+          </aside>
+        </div>
+      </header>
+
+      <main>
+        <section class="section services-section" id="services">
+          <div class="section-heading">
+            <p class="eyebrow">Our Services</p>
+            <h2>Structured for serious seafood buyers</h2>
+            <p>Professional yet approachable service for one-time orders and long-term clients.</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card">
+              <div class="service-icon">🐟</div>
+              <h3>Fresh Fish Supply</h3>
+              <p>Daily selections of premium fish prepared for retail customers and home delivery.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">❄️</div>
+              <h3>Cold-Pack Delivery</h3>
+              <p>Insulated packaging keeps orders protected from dispatch to doorstep.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">🍽️</div>
+              <h3>Restaurant Orders</h3>
+              <p>Reliable product sourcing for chefs, caterers, and hospitality teams.</p>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">📦</div>
+              <h3>Custom Packing</h3>
+              <p>Portioning, cleaning, and packing options based on cooking or service needs.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section" id="catalog">
+          <div class="section-heading">
+            <p class="eyebrow">Featured Fish</p>
+            <h2>Browse the current market selection</h2>
+            <p>Add products to the cart, then send an order request or contact inquiry.</p>
+          </div>
+          <div class="product-grid" id="product-grid"></div>
+        </section>
+
+        <section class="section process-section" id="process">
+          <div class="section-heading">
+            <p class="eyebrow">Process</p>
+            <h2>Simple from inquiry to delivery</h2>
+          </div>
+          <div class="timeline">
+            <article class="timeline-step">
+              <span class="timeline-number">01</span>
+              <div>
+                <h3>Request your order</h3>
+                <p>Submit the contact form or build a cart with the fish you need.</p>
+              </div>
+            </article>
+            <article class="timeline-step">
+              <span class="timeline-number">02</span>
+              <div>
+                <h3>Confirm details</h3>
+                <p>We verify quantity, availability, pricing, and the right delivery window.</p>
+              </div>
+            </article>
+            <article class="timeline-step">
+              <span class="timeline-number">03</span>
+              <div>
+                <h3>Fresh preparation</h3>
+                <p>Your order is packed cold and handled according to the selected service level.</p>
+              </div>
+            </article>
+            <article class="timeline-step">
+              <span class="timeline-number">04</span>
+              <div>
+                <h3>Receive and serve</h3>
+                <p>The order arrives ready for home cooking, restaurant prep, or resale use.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section testimonial-section" id="testimonials">
+          <div class="section-heading">
+            <p class="eyebrow">Testimonials</p>
+            <h2>What clients say</h2>
+          </div>
+          <div class="testimonial-slider">
+            <button class="slider-btn" id="prev-testimonial" aria-label="Previous testimonial">
+              ←
+            </button>
+            <article class="testimonial-card" id="testimonial-card">
+              <p class="testimonial-quote" id="testimonial-quote"></p>
+              <div class="testimonial-meta">
+                <strong id="testimonial-name"></strong>
+                <span id="testimonial-role"></span>
+              </div>
+            </article>
+            <button class="slider-btn" id="next-testimonial" aria-label="Next testimonial">→</button>
+          </div>
+          <div class="slider-dots" id="slider-dots" aria-label="Testimonial slider navigation"></div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+          <div class="section-heading">
+            <p class="eyebrow">Contact</p>
+            <h2>Start your order or request pricing</h2>
+            <p>
+              The main goal of this page is lead generation, so this form is built to capture buyers
+              fast.
+            </p>
+          </div>
+
+          <div class="contact-cards">
+            <article class="contact-card">
+              <span class="contact-card-label">Email us</span>
+              <h3>isroil55673600@gmail.com</h3>
+              <p>Use email for bulk requests, restaurant supply pricing, and delivery questions.</p>
+            </article>
+            <article class="contact-card">
+              <span class="contact-card-label">Call the market</span>
+              <h3>+998777775037</h3>
+              <p>Available Monday to Saturday, 8:00 AM to 6:00 PM for direct order support.</p>
+            </article>
+          </div>
+
+          <div class="checkout-grid">
+            <div class="cart-panel">
+              <div class="cart-header">
+                <h3>Your cart</h3>
+                <span id="cart-count">0 items</span>
+              </div>
+              <div id="cart-items" class="cart-items">
+                <p class="empty-state">No fish added yet.</p>
+              </div>
+              <div class="cart-total">
+                <span>Total</span>
+                <strong id="cart-total">$0.00</strong>
+              </div>
+            </div>
+
+            <form class="order-form" id="order-form">
+              <label>
+                Full name
+                <input type="text" name="name" placeholder="Client name" required />
+              </label>
+              <label>
+                Business or household
+                <input type="text" name="company" placeholder="Restaurant, shop, or home buyer" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="isroil55673600@gmail.com" required />
+              </label>
+              <label>
+                Phone
+                <input type="tel" name="phone" placeholder="+99877-777-50-37" required />
+              </label>
+              <label>
+                Delivery address
+                <textarea
+                  name="address"
+                  rows="4"
+                  placeholder="Street, city, ZIP code"
+                  required
+                ></textarea>
+              </label>
+              <label>
+                Order notes
+                <textarea
+                  name="notes"
+                  rows="4"
+                  placeholder="Tell us which fish you need, preferred quantities, and delivery timing"
+                ></textarea>
+              </label>
+              <button class="btn btn-primary btn-full" type="submit">Send Inquiry</button>
+              <p class="form-note" id="form-message">
+                This demo captures leads on-page and confirms the inquiry instantly.
+              </p>
+            </form>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
